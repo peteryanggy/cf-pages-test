@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cloudflare Pages 测试页面</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f0f0;
+            margin: 40px;
+            text-align: center;
+            color: #333;
+        }
+        h1 {
+            color: #1a73e8;
+        }
+        p {
+            font-size: 18px;
+            margin-top: 20px;
+        }
+        footer {
+            margin-top: 60px;
+            font-size: 14px;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+    <h1>欢迎使用 Cloudflare Pages</h1>
+    <p>这是一个简单的 HTML 静态测试页面。</p>
+    <footer>测试时间：<span id="time"></span></footer>
+
+    <script>
+        document.getElementById("time").textContent = new Date().toLocaleString();
+    </script>
+</body>
+</html>
